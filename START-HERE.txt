@@ -1,0 +1,34 @@
+REWRAPPED | Vercel deployment
+
+Extract the ZIP and open a terminal in the folder containing package.json.
+Install Node.js 24 LTS from https://nodejs.org/ if needed.
+
+To preview locally, run these commands one at a time.
+  npm ci
+  npm run dev -- --host 127.0.0.1
+Open the localhost URL printed in the terminal. Press Ctrl+C to stop.
+To check the production build and tests, run
+  npm run build
+  node --test tests/data.test.mjs tests/probe.test.mjs
+
+Read README.md before configuring live tracking.
+Edit public/config.json in a text editor. The official contractAddress,
+treasuryWallet and twitterUrl fields start empty. The sample addresses in
+src/FeedTest.tsx are visible to visitors and only used for the pre-launch
+Test API tool. You may replace those two default values with empty strings
+before publishing. The site does not sign or submit transactions.
+Never include a private key, recovery phrase or secret API key in this project.
+Trading fees and creator receipts need separate verification settings.
+A recent sample is not a lifetime total.
+
+An eligible account holder (16 or older) can deploy from this folder.
+Check https://vercel.com/legal/terms and choose a suitable plan for the use.
+The first deployment may immediately be public.
+  npx vercel login
+  npx vercel --prod
+Use the desired account, create a new project, use ./ as its directory,
+and keep the Vite settings. The production URL is printed on completion.
+For future updates, run npx vercel --prod again from the same folder.
+Keep the local .vercel folder for project linking. Do not commit it.
+
+This deploys the website only. It does not launch a token or run buybacks.
